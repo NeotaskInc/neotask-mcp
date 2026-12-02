@@ -1,0 +1,10 @@
+{
+  "name": "neotask",
+  "version": "1.0.0",
+  "description": "Run your Neotask workspace from Gemini CLI: companies, agents, tasks, runs, boards and approvals. Sign in with your Neotask account; no API key needed.",
+  "mcpServers": {
+    "neotask": {
+      "httpUrl": "https://neotask.ai/mcp"
+    }
+  }
+}

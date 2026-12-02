@@ -1,0 +1,16 @@
+{
+  "name": "neotask",
+  "displayName": "Neotask",
+  "description": "Run your Neotask workspace from Cursor: check companies, agents and runs, give your Neotask agents tasks and review the approvals waiting on you. Sign in with your Neotask account; no API key needed.",
+  "version": "1.0.0",
+  "repository": "https://github.com/NeotaskInc/neotask-mcp",
+  "author": {
+    "name": "Neotask",
+    "email": "team@neotask.ai",
+    "url": "https://neotask.ai"
+  },
+  "logo": "assets/logo.png",
+  "homepage": "https://neotask.ai/docs/mcp.md",
+  "license": "MIT",
+  "keywords": ["neotask", "agents", "tasks", "approvals", "automation", "mcp"]
+}
